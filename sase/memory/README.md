@@ -92,8 +92,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Type: `core`
 - Parent: `AGENTS.md`
 - Description: No description set.
-- Lines: 74
-- Approx. tokens: 982
+- Lines: 76
+- Approx. tokens: 1030
 
 ### `sase/memory/task_types.md`
 
@@ -119,8 +119,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
   types and tiers, the status lifecycle agents must never hand-edit, task-bead triage,
   phase-bead description prefixes, and non-cascading close, resolution, and note
   semantics.
-- Lines: 150
-- Approx. tokens: 2024
+- Lines: 152
+- Approx. tokens: 2073
 
 ### `sase/memory/sase_sizes.md`
 
@@ -137,8 +137,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Core notes: 1
 - Reference notes: 3
 - Web descriptor notes: 1
-- Total lines: 406
-- Total approx. tokens: 4905
+- Total lines: 410
+- Total approx. tokens: 5002
 
 ## Commands
 
